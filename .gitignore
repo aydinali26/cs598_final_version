@@ -1,0 +1,11 @@
+.venv/
+.env
+.pytest_cache/
+
+src/monitor_eval/
+src/motivation/
+src/logs/
+src/workspace/
+src/mrps/
+src/__pycache__/
+src/eval/__pycache__/

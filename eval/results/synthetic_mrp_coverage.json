@@ -1,0 +1,490 @@
+[
+  {
+    "n_traces": 5,
+    "n_reachable": 5668,
+    "n_seeds": 10,
+    "mean_fraction_covered": 0.0321453775582216,
+    "std_fraction_covered": 0.006283847908421803,
+    "mean_n_visited": 182.2,
+    "std_n_visited": 35.61684994493477,
+    "seeds": [
+      {
+        "seed": 0,
+        "n_visited": 216,
+        "fraction_covered": 0.038108680310515175
+      },
+      {
+        "seed": 1,
+        "n_visited": 210,
+        "fraction_covered": 0.03705010585744531
+      },
+      {
+        "seed": 2,
+        "n_visited": 182,
+        "fraction_covered": 0.03211009174311927
+      },
+      {
+        "seed": 3,
+        "n_visited": 237,
+        "fraction_covered": 0.041813690896259706
+      },
+      {
+        "seed": 4,
+        "n_visited": 142,
+        "fraction_covered": 0.025052928722653495
+      },
+      {
+        "seed": 5,
+        "n_visited": 192,
+        "fraction_covered": 0.03387438249823571
+      },
+      {
+        "seed": 6,
+        "n_visited": 208,
+        "fraction_covered": 0.03669724770642202
+      },
+      {
+        "seed": 7,
+        "n_visited": 150,
+        "fraction_covered": 0.02646436132674665
+      },
+      {
+        "seed": 8,
+        "n_visited": 118,
+        "fraction_covered": 0.02081863091037403
+      },
+      {
+        "seed": 9,
+        "n_visited": 167,
+        "fraction_covered": 0.029463655610444603
+      }
+    ]
+  },
+  {
+    "n_traces": 10,
+    "n_reachable": 5668,
+    "n_seeds": 10,
+    "mean_fraction_covered": 0.05758645024700071,
+    "std_fraction_covered": 0.006087288904958845,
+    "mean_n_visited": 326.4,
+    "std_n_visited": 34.50275351330673,
+    "seeds": [
+      {
+        "seed": 0,
+        "n_visited": 362,
+        "fraction_covered": 0.06386732533521525
+      },
+      {
+        "seed": 1,
+        "n_visited": 353,
+        "fraction_covered": 0.06227946365561045
+      },
+      {
+        "seed": 2,
+        "n_visited": 366,
+        "fraction_covered": 0.06457304163726182
+      },
+      {
+        "seed": 3,
+        "n_visited": 322,
+        "fraction_covered": 0.056810162314749474
+      },
+      {
+        "seed": 4,
+        "n_visited": 267,
+        "fraction_covered": 0.047106563161609036
+      },
+      {
+        "seed": 5,
+        "n_visited": 332,
+        "fraction_covered": 0.05857445306986592
+      },
+      {
+        "seed": 6,
+        "n_visited": 323,
+        "fraction_covered": 0.05698659139026112
+      },
+      {
+        "seed": 7,
+        "n_visited": 313,
+        "fraction_covered": 0.055222300635144675
+      },
+      {
+        "seed": 8,
+        "n_visited": 267,
+        "fraction_covered": 0.047106563161609036
+      },
+      {
+        "seed": 9,
+        "n_visited": 359,
+        "fraction_covered": 0.06333803810868031
+      }
+    ]
+  },
+  {
+    "n_traces": 20,
+    "n_reachable": 5668,
+    "n_seeds": 10,
+    "mean_fraction_covered": 0.09050811573747353,
+    "std_fraction_covered": 0.014856962446792679,
+    "mean_n_visited": 513.0,
+    "std_n_visited": 84.20926314842092,
+    "seeds": [
+      {
+        "seed": 0,
+        "n_visited": 471,
+        "fraction_covered": 0.08309809456598448
+      },
+      {
+        "seed": 1,
+        "n_visited": 525,
+        "fraction_covered": 0.09262526464361327
+      },
+      {
+        "seed": 2,
+        "n_visited": 442,
+        "fraction_covered": 0.0779816513761468
+      },
+      {
+        "seed": 3,
+        "n_visited": 523,
+        "fraction_covered": 0.09227240649258998
+      },
+      {
+        "seed": 4,
+        "n_visited": 436,
+        "fraction_covered": 0.07692307692307693
+      },
+      {
+        "seed": 5,
+        "n_visited": 538,
+        "fraction_covered": 0.09491884262526465
+      },
+      {
+        "seed": 6,
+        "n_visited": 463,
+        "fraction_covered": 0.08168666196189132
+      },
+      {
+        "seed": 7,
+        "n_visited": 647,
+        "fraction_covered": 0.11414961185603388
+      },
+      {
+        "seed": 8,
+        "n_visited": 410,
+        "fraction_covered": 0.07233592095977417
+      },
+      {
+        "seed": 9,
+        "n_visited": 675,
+        "fraction_covered": 0.11908962597035992
+      }
+    ]
+  },
+  {
+    "n_traces": 50,
+    "n_reachable": 5668,
+    "n_seeds": 10,
+    "mean_fraction_covered": 0.15920959774170784,
+    "std_fraction_covered": 0.019678795002742125,
+    "mean_n_visited": 902.4,
+    "std_n_visited": 111.53941007554236,
+    "seeds": [
+      {
+        "seed": 0,
+        "n_visited": 856,
+        "fraction_covered": 0.15102328863796755
+      },
+      {
+        "seed": 1,
+        "n_visited": 911,
+        "fraction_covered": 0.16072688779110797
+      },
+      {
+        "seed": 2,
+        "n_visited": 827,
+        "fraction_covered": 0.14590684544812985
+      },
+      {
+        "seed": 3,
+        "n_visited": 908,
+        "fraction_covered": 0.16019760056457305
+      },
+      {
+        "seed": 4,
+        "n_visited": 743,
+        "fraction_covered": 0.13108680310515172
+      },
+      {
+        "seed": 5,
+        "n_visited": 998,
+        "fraction_covered": 0.17607621736062104
+      },
+      {
+        "seed": 6,
+        "n_visited": 824,
+        "fraction_covered": 0.14537755822159493
+      },
+      {
+        "seed": 7,
+        "n_visited": 1103,
+        "fraction_covered": 0.19460127028934368
+      },
+      {
+        "seed": 8,
+        "n_visited": 796,
+        "fraction_covered": 0.14043754410726889
+      },
+      {
+        "seed": 9,
+        "n_visited": 1058,
+        "fraction_covered": 0.1866619618913197
+      }
+    ]
+  },
+  {
+    "n_traces": 100,
+    "n_reachable": 5668,
+    "n_seeds": 10,
+    "mean_fraction_covered": 0.22035991531404373,
+    "std_fraction_covered": 0.018699651046840165,
+    "mean_n_visited": 1249.0,
+    "std_n_visited": 105.98962213349003,
+    "seeds": [
+      {
+        "seed": 0,
+        "n_visited": 1169,
+        "fraction_covered": 0.2062455892731122
+      },
+      {
+        "seed": 1,
+        "n_visited": 1245,
+        "fraction_covered": 0.21965419901199718
+      },
+      {
+        "seed": 2,
+        "n_visited": 1087,
+        "fraction_covered": 0.19177840508115737
+      },
+      {
+        "seed": 3,
+        "n_visited": 1165,
+        "fraction_covered": 0.20553987297106563
+      },
+      {
+        "seed": 4,
+        "n_visited": 1193,
+        "fraction_covered": 0.21047988708539167
+      },
+      {
+        "seed": 5,
+        "n_visited": 1407,
+        "fraction_covered": 0.24823570924488356
+      },
+      {
+        "seed": 6,
+        "n_visited": 1187,
+        "fraction_covered": 0.2094213126323218
+      },
+      {
+        "seed": 7,
+        "n_visited": 1396,
+        "fraction_covered": 0.24629498941425548
+      },
+      {
+        "seed": 8,
+        "n_visited": 1254,
+        "fraction_covered": 0.221242060691602
+      },
+      {
+        "seed": 9,
+        "n_visited": 1387,
+        "fraction_covered": 0.24470712773465067
+      }
+    ]
+  },
+  {
+    "n_traces": 200,
+    "n_reachable": 5668,
+    "n_seeds": 10,
+    "mean_fraction_covered": 0.28902611150317575,
+    "std_fraction_covered": 0.02294430111505458,
+    "mean_n_visited": 1638.2,
+    "std_n_visited": 130.04829872012937,
+    "seeds": [
+      {
+        "seed": 0,
+        "n_visited": 1596,
+        "fraction_covered": 0.28158080451658435
+      },
+      {
+        "seed": 1,
+        "n_visited": 1780,
+        "fraction_covered": 0.3140437544107269
+      },
+      {
+        "seed": 2,
+        "n_visited": 1495,
+        "fraction_covered": 0.26376146788990823
+      },
+      {
+        "seed": 3,
+        "n_visited": 1542,
+        "fraction_covered": 0.2720536344389555
+      },
+      {
+        "seed": 4,
+        "n_visited": 1513,
+        "fraction_covered": 0.26693719124911786
+      },
+      {
+        "seed": 5,
+        "n_visited": 1723,
+        "fraction_covered": 0.30398729710656314
+      },
+      {
+        "seed": 6,
+        "n_visited": 1453,
+        "fraction_covered": 0.2563514467184192
+      },
+      {
+        "seed": 7,
+        "n_visited": 1699,
+        "fraction_covered": 0.2997529992942837
+      },
+      {
+        "seed": 8,
+        "n_visited": 1719,
+        "fraction_covered": 0.30328158080451656
+      },
+      {
+        "seed": 9,
+        "n_visited": 1862,
+        "fraction_covered": 0.3285109386026817
+      }
+    ]
+  },
+  {
+    "n_traces": 500,
+    "n_reachable": 5668,
+    "n_seeds": 10,
+    "mean_fraction_covered": 0.4081157374735356,
+    "std_fraction_covered": 0.02253943413406203,
+    "mean_n_visited": 2313.2,
+    "std_n_visited": 127.75351267186353,
+    "seeds": [
+      {
+        "seed": 0,
+        "n_visited": 2269,
+        "fraction_covered": 0.40031757233592097
+      },
+      {
+        "seed": 1,
+        "n_visited": 2393,
+        "fraction_covered": 0.42219477769936486
+      },
+      {
+        "seed": 2,
+        "n_visited": 2039,
+        "fraction_covered": 0.35973888496824274
+      },
+      {
+        "seed": 3,
+        "n_visited": 2249,
+        "fraction_covered": 0.3967889908256881
+      },
+      {
+        "seed": 4,
+        "n_visited": 2222,
+        "fraction_covered": 0.39202540578687367
+      },
+      {
+        "seed": 5,
+        "n_visited": 2335,
+        "fraction_covered": 0.41196189131968947
+      },
+      {
+        "seed": 6,
+        "n_visited": 2323,
+        "fraction_covered": 0.40984474241354973
+      },
+      {
+        "seed": 7,
+        "n_visited": 2506,
+        "fraction_covered": 0.44213126323218066
+      },
+      {
+        "seed": 8,
+        "n_visited": 2311,
+        "fraction_covered": 0.40772759350741
+      },
+      {
+        "seed": 9,
+        "n_visited": 2485,
+        "fraction_covered": 0.43842625264643614
+      }
+    ]
+  },
+  {
+    "n_traces": 1000,
+    "n_reachable": 5668,
+    "n_seeds": 10,
+    "mean_fraction_covered": 0.5169901199717714,
+    "std_fraction_covered": 0.02008752529659044,
+    "mean_n_visited": 2930.3,
+    "std_n_visited": 113.8560933810747,
+    "seeds": [
+      {
+        "seed": 0,
+        "n_visited": 3008,
+        "fraction_covered": 0.5306986591390261
+      },
+      {
+        "seed": 1,
+        "n_visited": 2960,
+        "fraction_covered": 0.5222300635144672
+      },
+      {
+        "seed": 2,
+        "n_visited": 2713,
+        "fraction_covered": 0.47865208186309105
+      },
+      {
+        "seed": 3,
+        "n_visited": 2913,
+        "fraction_covered": 0.5139378969654199
+      },
+      {
+        "seed": 4,
+        "n_visited": 2998,
+        "fraction_covered": 0.5289343683839096
+      },
+      {
+        "seed": 5,
+        "n_visited": 2876,
+        "fraction_covered": 0.507410021171489
+      },
+      {
+        "seed": 6,
+        "n_visited": 2865,
+        "fraction_covered": 0.505469301340861
+      },
+      {
+        "seed": 7,
+        "n_visited": 3009,
+        "fraction_covered": 0.5308750882145378
+      },
+      {
+        "seed": 8,
+        "n_visited": 2819,
+        "fraction_covered": 0.4973535638673253
+      },
+      {
+        "seed": 9,
+        "n_visited": 3142,
+        "fraction_covered": 0.5543401552575864
+      }
+    ]
+  }
+]
